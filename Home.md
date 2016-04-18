@@ -15,7 +15,7 @@ camgor is built on python 2.7
 
     python camgor.py -u https://github.com/facebook/react.git
 
-![reactjs map](/images/reactmap.png)
+![reactjs map](/PiyushDeshmukh/camgor/blob/master/images/reactmap.png)
 
 Additional functionality can be achieved by passing some flags, see help menu or read the docs for additional information.
 
