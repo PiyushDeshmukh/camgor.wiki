@@ -7,3 +7,5 @@ Fill the Token description with whatever you find appropriate and then click "Ge
 Copy the generated token and place it inside a `token.txt` file in the working directory right besides `camgor.py`.
 
 And that's all, you can go ahead and see the [Basic Usage](https://github.com/PiyushDeshmukh/camgor/wiki/Basic-Usage).
+
+nous sommes prêts maintenant
