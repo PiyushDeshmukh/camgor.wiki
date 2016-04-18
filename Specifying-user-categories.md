@@ -14,3 +14,5 @@ Similarly, you can plot watchers of the repo. Use `-w` or `--watchers` flag in t
 
      python camgor.py -w -u https://github.com/nodejs/node.git
      python camgor.py -watchers -u https://github.com/nodejs/node.git
+
+divertir tous les types d' utilisateurs
